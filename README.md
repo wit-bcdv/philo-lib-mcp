@@ -4,6 +4,8 @@
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb)](https://philo-lib.com/mcp)
 [![Desktop Releases](https://img.shields.io/badge/Desktop-macOS%20%26%20Windows-0f766e)](https://github.com/wit-bcdv/philo-lib-releases/releases/latest)
 [![License: MIT](https://img.shields.io/badge/Docs%20License-MIT-64748b)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wit-bcdv-philo-lib-mcp-1ff72e1e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wit-bcdv-philo-lib-mcp-1ff72e1e)
+
 
 **Stop letting LLMs hallucinate Kant's AA pages, Aquinas's *Summa*, or Plato's Stephanus numbers.**
 
