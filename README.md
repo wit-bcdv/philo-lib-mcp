@@ -2,6 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Website-philo--lib.com-1e293b)](https://philo-lib.com/en/)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb)](https://philo-lib.com/mcp)
+[![Philo-Lib MCP connector](https://glama.ai/mcp/connectors/com.philo-lib/philo-lib/badges/score.svg)](https://glama.ai/mcp/connectors/com.philo-lib/philo-lib)
 [![Desktop Releases](https://img.shields.io/badge/Desktop-macOS%20%26%20Windows-0f766e)](https://github.com/wit-bcdv/philo-lib-releases/releases/latest)
 [![License: MIT](https://img.shields.io/badge/Docs%20License-MIT-64748b)](LICENSE)
 
@@ -133,6 +134,8 @@ No $20/month lock-in, no auto-renewal traps, and one shared balance across Web, 
 ## Support & Links
 
 - Website: [https://philo-lib.com/en/](https://philo-lib.com/en/)
+- Remote MCP Docs: [https://philo-lib.com/mcp-server.html](https://philo-lib.com/mcp-server.html)
+- Glama MCP Connector: [https://glama.ai/mcp/connectors/com.philo-lib/philo-lib](https://glama.ai/mcp/connectors/com.philo-lib/philo-lib)
 - Desktop Releases: [https://github.com/wit-bcdv/philo-lib-releases](https://github.com/wit-bcdv/philo-lib-releases)
 - Technical Walkthrough: [DEV Community Showcase](https://dev.to/thomas_huang/philo-lib-a-primary-text-philosophy-archive-desktop-workbench-and-mcp-server-203800-1aim)
 - Contact: `support@philo-lib.com`
